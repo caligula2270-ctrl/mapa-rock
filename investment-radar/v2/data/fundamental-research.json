@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "engine": "deterministic-sec-fundamentals-v1",
-  "analysisDate": "2026-12-04",
-  "sourceRetrievedAt": "2026-12-04T19:14:04.209687+00:00",
+  "analysisDate": "2026-12-07",
+  "sourceRetrievedAt": "2026-12-07T23:52:59.973244+00:00",
   "sources": {
     "official": "https://data.sec.gov/api/xbrl/companyfacts/",
     "filingForms": [
@@ -28,7 +28,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "category": "software",
       "latestFiscalYearEnd": "2025-11-28",
-      "fiscalAgeDays": 371,
+      "fiscalAgeDays": 374,
       "status": "review_required",
       "annual": [
         {
@@ -682,7 +682,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896159.json",
       "category": "insurance",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 338,
+      "fiscalAgeDays": 341,
       "status": "blocked",
       "annual": [
         {
@@ -1216,7 +1216,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json",
       "category": "exchange",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 338,
+      "fiscalAgeDays": 341,
       "status": "review_required",
       "annual": [
         {
@@ -1894,7 +1894,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "category": "industrial",
       "latestFiscalYearEnd": "2025-11-02",
-      "fiscalAgeDays": 397,
+      "fiscalAgeDays": 400,
       "status": "blocked",
       "annual": [
         {
@@ -2521,7 +2521,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011641.json",
       "category": "distribution",
       "latestFiscalYearEnd": "2025-07-31",
-      "fiscalAgeDays": 491,
+      "fiscalAgeDays": 494,
       "status": "blocked",
       "annual": [
         {
@@ -3052,7 +3052,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "category": "digital_platform",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 338,
+      "fiscalAgeDays": 341,
       "status": "review_required",
       "annual": [
         {
@@ -3770,7 +3770,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
       "category": "payments",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 338,
+      "fiscalAgeDays": 341,
       "status": "review_required",
       "annual": [
         {
@@ -4457,7 +4457,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
       "category": "software",
       "latestFiscalYearEnd": "2026-06-30",
-      "fiscalAgeDays": 157,
+      "fiscalAgeDays": 160,
       "status": "review_required",
       "annual": [
         {
@@ -5180,7 +5180,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
       "category": "payments",
       "latestFiscalYearEnd": "2026-09-30",
-      "fiscalAgeDays": 65,
+      "fiscalAgeDays": 68,
       "status": "blocked",
       "annual": [
         {
