@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "engine": "sector-valuation-gated-v1",
-  "retrievedAt": "2026-12-16T04:47:22.966082+00:00",
+  "retrievedAt": "2026-12-16T19:57:28.959017+00:00",
   "warning": "SCENARIOS ARE ILLUSTRATIVE DIAGNOSTICS, NOT FAIR VALUES OR BUY PRICES",
   "modelPolicies": {
     "software": {

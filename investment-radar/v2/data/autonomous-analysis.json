@@ -2,7 +2,7 @@
   "schema": 1,
   "model": "research-analyst-evidence-gated-v1",
   "asOf": "2026-12-16",
-  "sourceRetrievedAt": "2026-12-16T04:47:22.966082+00:00",
+  "sourceRetrievedAt": "2026-12-16T19:57:28.959017+00:00",
   "policy": "ZERO automatic buy/entry recommendations; values are diagnostics only.",
   "companies": [
     {
