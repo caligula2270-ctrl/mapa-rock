@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "engine": "deterministic-sec-fundamentals-v1",
-  "analysisDate": "2026-12-16",
-  "sourceRetrievedAt": "2026-12-16T19:57:28.959017+00:00",
+  "analysisDate": "2026-12-17",
+  "sourceRetrievedAt": "2026-12-17T16:42:55.235695+00:00",
   "sources": {
     "official": "https://data.sec.gov/api/xbrl/companyfacts/",
     "filingForms": [
@@ -28,7 +28,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "category": "software",
       "latestFiscalYearEnd": "2025-11-28",
-      "fiscalAgeDays": 383,
+      "fiscalAgeDays": 384,
       "status": "review_required",
       "annual": [
         {
@@ -682,7 +682,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896159.json",
       "category": "insurance",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 350,
+      "fiscalAgeDays": 351,
       "status": "blocked",
       "annual": [
         {
@@ -1216,7 +1216,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json",
       "category": "exchange",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 350,
+      "fiscalAgeDays": 351,
       "status": "review_required",
       "annual": [
         {
@@ -1893,10 +1893,114 @@
       "cik": 315189,
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "category": "industrial",
-      "latestFiscalYearEnd": "2025-11-02",
-      "fiscalAgeDays": 409,
+      "latestFiscalYearEnd": "2026-11-01",
+      "fiscalAgeDays": 46,
       "status": "blocked",
       "annual": [
+        {
+          "yearEnd": "2026-11-01",
+          "operatingCashFlow": 5978000000.0,
+          "capex": 1144000000.0,
+          "revenue": 47704000000.0,
+          "netIncome": 4860000000.0,
+          "operatingIncome": null,
+          "weightedDilutedShares": 270800000.0,
+          "stockCompensation": 163000000.0,
+          "equity": 28248000000.0,
+          "assets": 105568000000.0,
+          "liabilities": 77313000000.0,
+          "cash": 7211000000.0,
+          "currentDebt": null,
+          "longDebt": null,
+          "shortDebt": null,
+          "freeCashFlowSimple": 4834000000.0,
+          "operatingMargin": null,
+          "freeCashFlowMargin": 0.101333,
+          "cashConversion": 1.230041,
+          "fcfPerDilutedShare": 17.850812,
+          "sources": {
+            "operating_cash_flow": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": "2025-11-03",
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "property_capex": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": "2025-11-03",
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "revenue": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": "2025-11-03",
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "net_income": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": "2025-11-03",
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "diluted_weighted_shares": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": "2025-11-03",
+              "form": "10-K",
+              "unit": "shares"
+            },
+            "stock_compensation": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": "2025-11-03",
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "shareholder_equity": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": null,
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "assets": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": null,
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "liabilities": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": null,
+              "form": "10-K",
+              "unit": "USD"
+            },
+            "cash": {
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
+              "end": "2026-11-01",
+              "start": null,
+              "form": "10-K",
+              "unit": "USD"
+            }
+          }
+        },
         {
           "yearEnd": "2025-11-02",
           "operatingCashFlow": 7459000000.0,
@@ -1920,80 +2024,80 @@
           "fcfPerDilutedShare": 22.447552,
           "sources": {
             "operating_cash_flow": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": "2024-10-28",
               "form": "10-K",
               "unit": "USD"
             },
             "property_capex": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": "2024-10-28",
               "form": "10-K",
               "unit": "USD"
             },
             "revenue": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": "2024-10-28",
               "form": "10-K",
               "unit": "USD"
             },
             "net_income": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": "2024-10-28",
               "form": "10-K",
               "unit": "USD"
             },
             "diluted_weighted_shares": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": "2024-10-28",
               "form": "10-K",
               "unit": "shares"
             },
             "stock_compensation": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": "2024-10-28",
               "form": "10-K",
               "unit": "USD"
             },
             "shareholder_equity": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": null,
               "form": "10-K",
               "unit": "USD"
             },
             "assets": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": null,
               "form": "10-K",
               "unit": "USD"
             },
             "liabilities": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": null,
               "form": "10-K",
               "unit": "USD"
             },
             "cash": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2025-11-02",
               "start": null,
               "form": "10-K",
@@ -2024,32 +2128,32 @@
           "fcfPerDilutedShare": 27.394442,
           "sources": {
             "operating_cash_flow": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": "2023-10-30",
               "form": "10-K",
               "unit": "USD"
             },
             "property_capex": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": "2023-10-30",
               "form": "10-K",
               "unit": "USD"
             },
             "revenue": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": "2023-10-30",
               "form": "10-K",
               "unit": "USD"
             },
             "net_income": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": "2023-10-30",
               "form": "10-K",
@@ -2064,16 +2168,16 @@
               "unit": "USD"
             },
             "diluted_weighted_shares": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": "2023-10-30",
               "form": "10-K",
               "unit": "shares"
             },
             "stock_compensation": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": "2023-10-30",
               "form": "10-K",
@@ -2088,8 +2192,8 @@
               "unit": "USD"
             },
             "assets": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": null,
               "form": "10-K",
@@ -2104,8 +2208,8 @@
               "unit": "USD"
             },
             "cash": {
-              "accession": "0001104659-25-122321",
-              "filed": "2025-12-18",
+              "accession": "0001104659-26-138268",
+              "filed": "2026-12-17",
               "end": "2024-10-27",
               "start": null,
               "form": "10-K",
@@ -2336,158 +2440,9 @@
               "unit": "USD"
             }
           }
-        },
-        {
-          "yearEnd": "2021-10-31",
-          "operatingCashFlow": 7726000000.0,
-          "capex": 848000000.0,
-          "revenue": 44024000000.0,
-          "netIncome": 5963000000.0,
-          "operatingIncome": 8012000000.0,
-          "weightedDilutedShares": 314000000.0,
-          "stockCompensation": 82000000.0,
-          "equity": 18431000000.0,
-          "assets": 84114000000.0,
-          "liabilities": 65680000000.0,
-          "cash": 8017000000.0,
-          "currentDebt": null,
-          "longDebt": 32888000000.0,
-          "shortDebt": null,
-          "freeCashFlowSimple": 6878000000.0,
-          "operatingMargin": 0.181992,
-          "freeCashFlowMargin": 0.156233,
-          "cashConversion": 1.295657,
-          "fcfPerDilutedShare": 21.904459,
-          "sources": {
-            "operating_cash_flow": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "property_capex": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "revenue": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "net_income": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "operating_income": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "diluted_weighted_shares": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "shares"
-            },
-            "stock_compensation": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": "2020-11-02",
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "shareholder_equity": {
-              "accession": "0001558370-22-018703",
-              "filed": "2022-12-15",
-              "end": "2021-10-31",
-              "start": null,
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "assets": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": null,
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "liabilities": {
-              "accession": "0001558370-22-018703",
-              "filed": "2022-12-15",
-              "end": "2021-10-31",
-              "start": null,
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "cash": {
-              "accession": "0001558370-23-019812",
-              "filed": "2023-12-15",
-              "end": "2021-10-31",
-              "start": null,
-              "form": "10-K",
-              "unit": "USD"
-            },
-            "long_term_debt": {
-              "accession": "0001558370-21-016864",
-              "filed": "2021-12-16",
-              "end": "2021-10-31",
-              "start": null,
-              "form": "10-K",
-              "unit": "USD"
-            }
-          }
         }
       ],
-      "interimYTD": {
-        "type": "as_file_ytd_10q_not_annualized",
-        "start": "2025-11-03",
-        "end": "2026-08-02",
-        "filed": "2026-08-27",
-        "metrics": {
-          "operatingCashFlow": 3250000000.0,
-          "capex": 716000000.0,
-          "revenue": null,
-          "netIncome": 3808000000.0,
-          "freeCashFlowSimple": 2534000000.0
-        },
-        "sources": {
-          "operatingCashFlow": {
-            "accn": "0001104659-26-102213",
-            "filed": "2026-08-27",
-            "unit": "USD"
-          },
-          "capex": {
-            "accn": "0001104659-26-102213",
-            "filed": "2026-08-27",
-            "unit": "USD"
-          },
-          "netIncome": {
-            "accn": "0001104659-26-102213",
-            "filed": "2026-08-27",
-            "unit": "USD"
-          }
-        }
-      },
+      "interimYTD": null,
       "partialScore": {
         "moat": null,
         "returns": null,
@@ -2503,12 +2458,6 @@
           "severity": "block",
           "code": "FINANCE_ARM_SEGMENT",
           "detail": "Industrial and captive finance cash flows must be separated before valuation"
-        },
-        {
-          "severity": "review",
-          "code": "INTERIM_PERIOD_NOT_IN_FY_SCREEN",
-          "period": "2026-08-02",
-          "detail": "Newer interim YTD information exists; prior fiscal-year screen excludes it"
         }
       ],
       "investmentSignal": "disabled",
@@ -2521,7 +2470,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011641.json",
       "category": "distribution",
       "latestFiscalYearEnd": "2025-07-31",
-      "fiscalAgeDays": 503,
+      "fiscalAgeDays": 504,
       "status": "blocked",
       "annual": [
         {
@@ -3052,7 +3001,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "category": "digital_platform",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 350,
+      "fiscalAgeDays": 351,
       "status": "review_required",
       "annual": [
         {
@@ -3770,7 +3719,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
       "category": "payments",
       "latestFiscalYearEnd": "2025-12-31",
-      "fiscalAgeDays": 350,
+      "fiscalAgeDays": 351,
       "status": "review_required",
       "annual": [
         {
@@ -4457,7 +4406,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
       "category": "software",
       "latestFiscalYearEnd": "2026-06-30",
-      "fiscalAgeDays": 169,
+      "fiscalAgeDays": 170,
       "status": "review_required",
       "annual": [
         {
@@ -5180,7 +5129,7 @@
       "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
       "category": "payments",
       "latestFiscalYearEnd": "2026-09-30",
-      "fiscalAgeDays": 77,
+      "fiscalAgeDays": 78,
       "status": "blocked",
       "annual": [
         {

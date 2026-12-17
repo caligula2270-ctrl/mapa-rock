@@ -1206,41 +1206,119 @@
       "sector": "industrial",
       "fiscalAnnualBridges": [
         {
+          "fiscalYearEnd": "2026-11-01",
+          "sourceTags": {
+            "interest_expense": {
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
+              "form": "10-K"
+            },
+            "income_tax_expense": {
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
+              "form": "10-K"
+            },
+            "depreciation_and_amortization": {
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
+              "form": "10-K"
+            },
+            "purchase_businesses_net_cash": {
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
+              "form": "10-K"
+            },
+            "ppe_accrued": {
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
+              "form": "10-K"
+            }
+          },
+          "reported": {
+            "revenue": 47704000000.0,
+            "EBIT": null,
+            "netIncome": 4860000000.0,
+            "cashFromOperations": 5978000000.0,
+            "capitalExpenditureCash": 1144000000.0,
+            "depreciationAndAmortization": 2361000000.0,
+            "interestExpense": 2849000000.0,
+            "taxExpense": 1584000000.0,
+            "pretaxIncome": null,
+            "reportedTaxRatioNotMarginal": null,
+            "changeOperatingWorkingCapitalUnverifiedSign": null,
+            "acquisitionCash": 455000000.0,
+            "unpaidPPE": 169000000.0,
+            "stockBasedCompensation": 163000000.0,
+            "debtProceedsLongTerm": null,
+            "debtRepaymentsLongTerm": null,
+            "otherDebtProceeds": null,
+            "otherDebtRepayments": null
+          },
+          "reconciliations": {
+            "cfoMinusPPECapex": 4834000000.0,
+            "cashAfterSBCProxy": 4671000000.0,
+            "netDebtIssuedPartial": null,
+            "fcfeCashPlusBorrowingProxy": null,
+            "fcffFromCFOAndReportedInterestTax": null,
+            "fcffEBITWorkingCapitalBridge": null,
+            "fcffCrossCheckGapPct": null
+          },
+          "issues": [
+            "SECTOR_NOT_GENERAL_CORPORATE_FCFF",
+            "OPERATING_EARNINGS_MISSING",
+            "EFFECTIVE_TAX_RATE_NOT_USABLE",
+            "OPERATING_WORKING_CAPITAL_DELTA_NOT_ISOLATED",
+            "NET_BORROWING_CATEGORIES_UNRESOLVED"
+          ],
+          "fcffVerified": false,
+          "fcfeVerified": false
+        },
+        {
           "fiscalYearEnd": "2025-11-02",
           "sourceTags": {
             "interest_expense": {
               "start": "2024-10-28",
               "end": "2025-11-02",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "income_tax_expense": {
               "start": "2024-10-28",
               "end": "2025-11-02",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "depreciation_and_amortization": {
               "start": "2024-10-28",
               "end": "2025-11-02",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "purchase_businesses_net_cash": {
               "start": "2024-10-28",
               "end": "2025-11-02",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "ppe_accrued": {
               "start": "2024-10-28",
               "end": "2025-11-02",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             }
           },
@@ -1289,29 +1367,29 @@
             "interest_expense": {
               "start": "2023-10-30",
               "end": "2024-10-27",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "income_tax_expense": {
               "start": "2023-10-30",
               "end": "2024-10-27",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "depreciation_and_amortization": {
               "start": "2023-10-30",
               "end": "2024-10-27",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             },
             "ppe_accrued": {
               "start": "2023-10-30",
               "end": "2024-10-27",
-              "filed": "2025-12-18",
-              "accn": "0001104659-25-122321",
+              "filed": "2026-12-17",
+              "accn": "0001104659-26-138268",
               "form": "10-K"
             }
           },
@@ -1521,104 +1599,13 @@
           ],
           "fcffVerified": false,
           "fcfeVerified": false
-        },
-        {
-          "fiscalYearEnd": "2021-10-31",
-          "sourceTags": {
-            "interest_expense": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2023-12-15",
-              "accn": "0001558370-23-019812",
-              "form": "10-K"
-            },
-            "income_tax_expense": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2023-12-15",
-              "accn": "0001558370-23-019812",
-              "form": "10-K"
-            },
-            "depreciation_and_amortization": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2023-12-15",
-              "accn": "0001558370-23-019812",
-              "form": "10-K"
-            },
-            "proceeds_long_term_debt": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2022-12-15",
-              "accn": "0001558370-22-018703",
-              "form": "10-K"
-            },
-            "repayments_long_term_debt": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2022-12-15",
-              "accn": "0001558370-22-018703",
-              "form": "10-K"
-            },
-            "purchase_businesses_net_cash": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2023-12-15",
-              "accn": "0001558370-23-019812",
-              "form": "10-K"
-            },
-            "ppe_accrued": {
-              "start": "2020-11-02",
-              "end": "2021-10-31",
-              "filed": "2023-12-15",
-              "accn": "0001558370-23-019812",
-              "form": "10-K"
-            }
-          },
-          "reported": {
-            "revenue": 44024000000.0,
-            "EBIT": 8012000000.0,
-            "netIncome": 5963000000.0,
-            "cashFromOperations": 7726000000.0,
-            "capitalExpenditureCash": 848000000.0,
-            "depreciationAndAmortization": 2050000000.0,
-            "interestExpense": 993000000.0,
-            "taxExpense": 1658000000.0,
-            "pretaxIncome": null,
-            "reportedTaxRatioNotMarginal": null,
-            "changeOperatingWorkingCapitalUnverifiedSign": null,
-            "acquisitionCash": 244000000.0,
-            "unpaidPPE": 121000000.0,
-            "stockBasedCompensation": 82000000.0,
-            "debtProceedsLongTerm": 8722000000.0,
-            "debtRepaymentsLongTerm": 7090000000.0,
-            "otherDebtProceeds": null,
-            "otherDebtRepayments": null
-          },
-          "reconciliations": {
-            "cfoMinusPPECapex": 6878000000.0,
-            "cashAfterSBCProxy": 6796000000.0,
-            "netDebtIssuedPartial": null,
-            "fcfeCashPlusBorrowingProxy": null,
-            "fcffFromCFOAndReportedInterestTax": null,
-            "fcffEBITWorkingCapitalBridge": null,
-            "fcffCrossCheckGapPct": null
-          },
-          "issues": [
-            "SECTOR_NOT_GENERAL_CORPORATE_FCFF",
-            "EFFECTIVE_TAX_RATE_NOT_USABLE",
-            "OPERATING_WORKING_CAPITAL_DELTA_NOT_ISOLATED",
-            "NET_BORROWING_CATEGORIES_UNRESOLVED"
-          ],
-          "fcffVerified": false,
-          "fcfeVerified": false
         }
       ],
       "verification": {
         "annualRows": 5,
         "fullFCFF": 0,
         "fullFCFE": 0,
-        "pendingSourceEvidence": 22
+        "pendingSourceEvidence": 23
       },
       "method": "GAAP tag-level cash bridge with strict controls; not yet normalized FCFF or FCFE"
     },
@@ -21701,13 +21688,21 @@
             "definition": "The cash outflow associated with the acquisition of long-lived, physical assets that are used in the normal conduct of business to produce goods and services and not intended for resale; includes cash outflows to pay for construction of self-constructed assets.",
             "latest": {
               "start": "2025-11-03",
-              "end": "2026-08-02",
-              "filed": "2026-08-27",
-              "form": "10-Q",
-              "accn": "0001104659-26-102213",
-              "val": 716000000
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "form": "10-K",
+              "accn": "0001104659-26-138268",
+              "val": 1144000000
             },
             "otherRecent": [
+              {
+                "start": "2025-11-03",
+                "end": "2026-08-02",
+                "filed": "2026-08-27",
+                "form": "10-Q",
+                "accn": "0001104659-26-102213",
+                "val": 716000000
+              },
               {
                 "start": "2025-11-03",
                 "end": "2026-05-03",
@@ -21723,6 +21718,14 @@
                 "form": "10-Q",
                 "accn": "0001104659-26-020158",
                 "val": 256000000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 1360000000
               },
               {
                 "start": "2024-10-28",
@@ -21779,6 +21782,14 @@
                 "form": "10-Q",
                 "accn": "0001558370-25-001714",
                 "val": 352000000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 1640000000
               },
               {
                 "start": "2023-10-30",
@@ -21915,30 +21926,6 @@
                 "form": "10-Q",
                 "accn": "0001558370-23-001877",
                 "val": 315000000
-              },
-              {
-                "start": "2021-11-01",
-                "end": "2022-10-30",
-                "filed": "2024-12-12",
-                "form": "10-K",
-                "accn": "0001558370-24-016169",
-                "val": 1134000000
-              },
-              {
-                "start": "2021-11-01",
-                "end": "2022-10-30",
-                "filed": "2023-12-15",
-                "form": "10-K",
-                "accn": "0001558370-23-019812",
-                "val": 1134000000
-              },
-              {
-                "start": "2021-11-01",
-                "end": "2022-10-30",
-                "filed": "2022-12-15",
-                "form": "10-K",
-                "accn": "0001558370-22-018703",
-                "val": 1134000000
               }
             ]
           }
@@ -21951,13 +21938,21 @@
             "definition": "The aggregate expense recognized in the current period that allocates the cost of tangible assets, intangible assets, or depleting assets to periods that benefit from use of the assets.",
             "latest": {
               "start": "2025-11-03",
-              "end": "2026-08-02",
-              "filed": "2026-08-27",
-              "form": "10-Q",
-              "accn": "0001104659-26-102213",
-              "val": 1787000000
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "form": "10-K",
+              "accn": "0001104659-26-138268",
+              "val": 2361000000
             },
             "otherRecent": [
+              {
+                "start": "2025-11-03",
+                "end": "2026-08-02",
+                "filed": "2026-08-27",
+                "form": "10-Q",
+                "accn": "0001104659-26-102213",
+                "val": 1787000000
+              },
               {
                 "start": "2026-05-04",
                 "end": "2026-08-02",
@@ -21989,6 +21984,14 @@
                 "form": "10-Q",
                 "accn": "0001104659-26-020158",
                 "val": 590000000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 2229000000
               },
               {
                 "start": "2024-10-28",
@@ -22061,6 +22064,14 @@
                 "form": "10-Q",
                 "accn": "0001558370-25-001714",
                 "val": 549000000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 2118000000
               },
               {
                 "start": "2023-10-30",
@@ -22165,30 +22176,6 @@
                 "form": "10-Q",
                 "accn": "0001558370-23-015380",
                 "val": 1527000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-04-30",
-                "filed": "2024-05-30",
-                "form": "10-Q",
-                "accn": "0001558370-24-008770",
-                "val": 995000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-04-30",
-                "filed": "2023-06-01",
-                "form": "10-Q",
-                "accn": "0001558370-23-010713",
-                "val": 995000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-01-29",
-                "filed": "2024-02-29",
-                "form": "10-Q",
-                "accn": "0001558370-24-002149",
-                "val": 494000000
               }
             ]
           },
@@ -22399,13 +22386,21 @@
             "definition": "The aggregate expense charged against earnings to allocate the cost of intangible assets (nonphysical assets not used in production) in a systematic and rational manner to the periods expected to benefit from such assets. As a noncash expense, this element is added back to net in",
             "latest": {
               "start": "2025-11-03",
-              "end": "2026-08-02",
-              "filed": "2026-08-27",
-              "form": "10-Q",
-              "accn": "0001104659-26-102213",
-              "val": 110000000
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "form": "10-K",
+              "accn": "0001104659-26-138268",
+              "val": 149000000
             },
             "otherRecent": [
+              {
+                "start": "2025-11-03",
+                "end": "2026-08-02",
+                "filed": "2026-08-27",
+                "form": "10-Q",
+                "accn": "0001104659-26-102213",
+                "val": 110000000
+              },
               {
                 "start": "2026-05-04",
                 "end": "2026-08-02",
@@ -22437,6 +22432,14 @@
                 "form": "10-Q",
                 "accn": "0001104659-26-020158",
                 "val": 34000000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 143000000
               },
               {
                 "start": "2024-10-28",
@@ -22529,6 +22532,14 @@
               {
                 "start": "2023-10-30",
                 "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 166000000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
                 "filed": "2025-12-18",
                 "form": "10-K",
                 "accn": "0001104659-25-122321",
@@ -22613,30 +22624,6 @@
                 "form": "10-Q",
                 "accn": "0001558370-25-001714",
                 "val": 42000000
-              },
-              {
-                "start": "2023-10-30",
-                "end": "2024-01-28",
-                "filed": "2024-02-29",
-                "form": "10-Q",
-                "accn": "0001558370-24-002149",
-                "val": 42000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2025-12-18",
-                "form": "10-K",
-                "accn": "0001104659-25-122321",
-                "val": 169000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2024-12-12",
-                "form": "10-K",
-                "accn": "0001558370-24-016169",
-                "val": 169000000
               }
             ]
           }
@@ -22649,13 +22636,21 @@
             "definition": "Amount of the cost of borrowed funds accounted for as interest expense.",
             "latest": {
               "start": "2025-11-03",
-              "end": "2026-08-02",
-              "filed": "2026-08-27",
-              "form": "10-Q",
-              "accn": "0001104659-26-102213",
-              "val": 2141000000
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "form": "10-K",
+              "accn": "0001104659-26-138268",
+              "val": 2849000000
             },
             "otherRecent": [
+              {
+                "start": "2025-11-03",
+                "end": "2026-08-02",
+                "filed": "2026-08-27",
+                "form": "10-Q",
+                "accn": "0001104659-26-102213",
+                "val": 2141000000
+              },
               {
                 "start": "2026-05-04",
                 "end": "2026-08-02",
@@ -22687,6 +22682,14 @@
                 "form": "10-Q",
                 "accn": "0001104659-26-020158",
                 "val": 719000000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 3170000000
               },
               {
                 "start": "2024-10-28",
@@ -22779,6 +22782,14 @@
               {
                 "start": "2023-10-30",
                 "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 3348000000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
                 "filed": "2025-12-18",
                 "form": "10-K",
                 "accn": "0001104659-25-122321",
@@ -22863,30 +22874,6 @@
                 "form": "10-Q",
                 "accn": "0001558370-25-001714",
                 "val": 802000000
-              },
-              {
-                "start": "2023-10-30",
-                "end": "2024-01-28",
-                "filed": "2024-02-29",
-                "form": "10-Q",
-                "accn": "0001558370-24-002149",
-                "val": 802000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2025-12-18",
-                "form": "10-K",
-                "accn": "0001104659-25-122321",
-                "val": 2453000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2024-12-12",
-                "form": "10-K",
-                "accn": "0001558370-24-016169",
-                "val": 2453000000
               }
             ]
           }
@@ -23399,13 +23386,21 @@
             "definition": "The average number of shares or units issued and outstanding that are used in calculating diluted EPS or earnings per unit (EPU), determined based on the timing of issuance of shares or units in the period.",
             "latest": {
               "start": "2025-11-03",
-              "end": "2026-08-02",
-              "filed": "2026-08-27",
-              "form": "10-Q",
-              "accn": "0001104659-26-102213",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "form": "10-K",
+              "accn": "0001104659-26-138268",
               "val": 270800000
             },
             "otherRecent": [
+              {
+                "start": "2025-11-03",
+                "end": "2026-08-02",
+                "filed": "2026-08-27",
+                "form": "10-Q",
+                "accn": "0001104659-26-102213",
+                "val": 270800000
+              },
               {
                 "start": "2026-05-04",
                 "end": "2026-08-02",
@@ -23437,6 +23432,14 @@
                 "form": "10-Q",
                 "accn": "0001104659-26-020158",
                 "val": 270900000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 271700000
               },
               {
                 "start": "2024-10-28",
@@ -23529,6 +23532,14 @@
               {
                 "start": "2023-10-30",
                 "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 277100000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
                 "filed": "2025-12-18",
                 "form": "10-K",
                 "accn": "0001104659-25-122321",
@@ -23613,30 +23624,6 @@
                 "form": "10-Q",
                 "accn": "0001558370-25-001714",
                 "val": 281100000
-              },
-              {
-                "start": "2023-10-30",
-                "end": "2024-01-28",
-                "filed": "2024-02-29",
-                "form": "10-Q",
-                "accn": "0001558370-24-002149",
-                "val": 281100000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2025-12-18",
-                "form": "10-K",
-                "accn": "0001104659-25-122321",
-                "val": 293600000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2024-12-12",
-                "form": "10-K",
-                "accn": "0001558370-24-016169",
-                "val": 293600000
               }
             ]
           }
@@ -23649,13 +23636,21 @@
             "definition": "Amount of current income tax expense (benefit) and deferred income tax expense (benefit) pertaining to continuing operations.",
             "latest": {
               "start": "2025-11-03",
-              "end": "2026-08-02",
-              "filed": "2026-08-27",
-              "form": "10-Q",
-              "accn": "0001104659-26-102213",
-              "val": 1243000000
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
+              "form": "10-K",
+              "accn": "0001104659-26-138268",
+              "val": 1584000000
             },
             "otherRecent": [
+              {
+                "start": "2025-11-03",
+                "end": "2026-08-02",
+                "filed": "2026-08-27",
+                "form": "10-Q",
+                "accn": "0001104659-26-102213",
+                "val": 1243000000
+              },
               {
                 "start": "2026-05-04",
                 "end": "2026-08-02",
@@ -23687,6 +23682,14 @@
                 "form": "10-Q",
                 "accn": "0001104659-26-020158",
                 "val": 196000000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 1259000000
               },
               {
                 "start": "2024-10-28",
@@ -23779,6 +23782,14 @@
               {
                 "start": "2023-10-30",
                 "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 2094000000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
                 "filed": "2025-12-18",
                 "form": "10-K",
                 "accn": "0001104659-25-122321",
@@ -23863,30 +23874,6 @@
                 "form": "10-Q",
                 "accn": "0001558370-25-001714",
                 "val": 469000000
-              },
-              {
-                "start": "2023-10-30",
-                "end": "2024-01-28",
-                "filed": "2024-02-29",
-                "form": "10-Q",
-                "accn": "0001558370-24-002149",
-                "val": 469000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2025-12-18",
-                "form": "10-K",
-                "accn": "0001104659-25-122321",
-                "val": 2871000000
-              },
-              {
-                "start": "2022-10-31",
-                "end": "2023-10-29",
-                "filed": "2024-12-12",
-                "form": "10-K",
-                "accn": "0001558370-24-016169",
-                "val": 2871000000
               }
             ]
           },
@@ -23896,14 +23883,38 @@
             "label": "Income Taxes Paid, Net",
             "definition": "The amount of cash paid during the current period to foreign, federal, state, and local authorities as taxes on income, net of any cash received during the current period as refunds for the overpayment of taxes.",
             "latest": {
-              "start": "2024-10-28",
-              "end": "2025-11-02",
-              "filed": "2025-12-18",
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "filed": "2026-12-17",
               "form": "10-K",
-              "accn": "0001104659-25-122321",
-              "val": 1647000000
+              "accn": "0001104659-26-138268",
+              "val": 2134000000
             },
             "otherRecent": [
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 1647000000
+              },
+              {
+                "start": "2024-10-28",
+                "end": "2025-11-02",
+                "filed": "2025-12-18",
+                "form": "10-K",
+                "accn": "0001104659-25-122321",
+                "val": 1647000000
+              },
+              {
+                "start": "2023-10-30",
+                "end": "2024-10-27",
+                "filed": "2026-12-17",
+                "form": "10-K",
+                "accn": "0001104659-26-138268",
+                "val": 2518000000
+              },
               {
                 "start": "2023-10-30",
                 "end": "2024-10-27",
@@ -24111,30 +24122,6 @@
                 "form": "10-K",
                 "accn": "0001047469-17-007719",
                 "val": 392000000
-              },
-              {
-                "start": "2014-11-03",
-                "end": "2015-11-01",
-                "filed": "2017-12-18",
-                "form": "10-K",
-                "accn": "0001047469-17-007719",
-                "val": 901000000
-              },
-              {
-                "start": "2014-11-01",
-                "end": "2015-10-31",
-                "filed": "2016-12-19",
-                "form": "10-K",
-                "accn": "0001047469-16-017244",
-                "val": 901000000
-              },
-              {
-                "start": "2014-11-01",
-                "end": "2015-10-31",
-                "filed": "2015-12-18",
-                "form": "10-K",
-                "accn": "0001047469-15-009300",
-                "val": 901000000
               }
             ]
           }

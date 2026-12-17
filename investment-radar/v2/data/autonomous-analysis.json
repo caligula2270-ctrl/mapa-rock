@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "model": "research-analyst-evidence-gated-v1",
-  "asOf": "2026-12-16",
-  "sourceRetrievedAt": "2026-12-16T19:57:28.959017+00:00",
+  "asOf": "2026-12-17",
+  "sourceRetrievedAt": "2026-12-17T16:42:55.235695+00:00",
   "policy": "ZERO automatic buy/entry recommendations; values are diagnostics only.",
   "companies": [
     {
@@ -10,7 +10,7 @@
       "name": "Adobe",
       "sector": "software",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2025-11-28",
       "latestInterimYTD": "2026-08-28",
       "evidence": {
@@ -175,7 +175,7 @@
       "name": "Chubb",
       "sector": "insurance",
       "model": "adjusted_book_and_normalized_core_roe_required",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2025-12-31",
       "latestInterimYTD": "2026-09-30",
       "evidence": {
@@ -232,7 +232,9 @@
         "VALUATION_INPUTS_COMPLETE",
         "INSURANCE_RESERVES_AND_ROE"
       ],
-      "warnings": [],
+      "warnings": [
+        "FULL_YEAR_REPORT_OLDER_THAN_350_DAYS"
+      ],
       "readiness": "blocked",
       "decisionReady": false,
       "approvedFairValueUSD": null,
@@ -244,7 +246,7 @@
       "name": "CME Group",
       "sector": "exchange",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2025-12-31",
       "latestInterimYTD": "2026-09-30",
       "evidence": {
@@ -395,7 +397,9 @@
         "FORWARD_REINVESTMENT_FORECAST",
         "COST_OF_EQUITY_CALIBRATION"
       ],
-      "warnings": [],
+      "warnings": [
+        "FULL_YEAR_REPORT_OLDER_THAN_350_DAYS"
+      ],
       "readiness": "research_only",
       "decisionReady": false,
       "approvedFairValueUSD": null,
@@ -407,12 +411,12 @@
       "name": "Deere",
       "sector": "industrial",
       "model": "sum_of_industrial_finance_parts_required",
-      "asOf": "2026-12-16",
-      "lastFiscalYear": "2025-11-02",
-      "latestInterimYTD": "2026-08-02",
+      "asOf": "2026-12-17",
+      "lastFiscalYear": "2026-11-01",
+      "latestInterimYTD": null,
       "evidence": {
         "sourceURL": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
-        "normalizedFactsAccession": "0001104659-25-122321",
+        "normalizedFactsAccession": "0001104659-26-138268",
         "balanceBridgeURL": null
       },
       "revenueGrowth3FY": [],
@@ -440,7 +444,7 @@
         "NO_FUNDAMENTAL_BLOCK": false,
         "NO_REVENUE_CONFLICT": true,
         "NO_MAJOR_MARGIN_SHOCK": true,
-        "CURRENT_QUARTER_REVIEWED": false,
+        "CURRENT_QUARTER_REVIEWED": true,
         "SECTOR_ACCOUNTING_BRIDGE": false,
         "MOAT_ROIC_EVIDENCE": false,
         "FORWARD_REINVESTMENT_FORECAST": false,
@@ -453,7 +457,6 @@
         "REPORTED_CASH_RECONCILED",
         "DILUTED_SHARES_TIED",
         "NO_FUNDAMENTAL_BLOCK",
-        "CURRENT_QUARTER_REVIEWED",
         "SECTOR_ACCOUNTING_BRIDGE",
         "MOAT_ROIC_EVIDENCE",
         "FORWARD_REINVESTMENT_FORECAST",
@@ -461,9 +464,7 @@
         "VALUATION_INPUTS_COMPLETE",
         "CAPTIVE_FINANCE_SEPARATED"
       ],
-      "warnings": [
-        "FULL_YEAR_REPORT_OLDER_THAN_350_DAYS"
-      ],
+      "warnings": [],
       "readiness": "blocked",
       "decisionReady": false,
       "approvedFairValueUSD": null,
@@ -475,7 +476,7 @@
       "name": "Ferguson Enterprises",
       "sector": "distribution",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2025-07-31",
       "latestInterimYTD": "2025-10-31",
       "evidence": {
@@ -553,7 +554,7 @@
       "name": "Alphabet",
       "sector": "digital_platform",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2025-12-31",
       "latestInterimYTD": "2026-09-30",
       "evidence": {
@@ -707,7 +708,8 @@
         "AI_CAPEX_SCENARIOS_UNDERWRITTEN"
       ],
       "warnings": [
-        "CAPEX_OVER_20PCT_OF_REVENUE"
+        "CAPEX_OVER_20PCT_OF_REVENUE",
+        "FULL_YEAR_REPORT_OLDER_THAN_350_DAYS"
       ],
       "readiness": "research_only",
       "decisionReady": false,
@@ -720,7 +722,7 @@
       "name": "Mastercard",
       "sector": "payments",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2025-12-31",
       "latestInterimYTD": "2026-09-30",
       "evidence": {
@@ -872,7 +874,9 @@
         "FORWARD_REINVESTMENT_FORECAST",
         "COST_OF_EQUITY_CALIBRATION"
       ],
-      "warnings": [],
+      "warnings": [
+        "FULL_YEAR_REPORT_OLDER_THAN_350_DAYS"
+      ],
       "readiness": "research_only",
       "decisionReady": false,
       "approvedFairValueUSD": null,
@@ -884,7 +888,7 @@
       "name": "Microsoft",
       "sector": "software",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2026-06-30",
       "latestInterimYTD": "2026-09-30",
       "evidence": {
@@ -1049,7 +1053,7 @@
       "name": "Visa",
       "sector": "payments",
       "model": "owner_cash_proxy_equity_dcf",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "lastFiscalYear": "2026-09-30",
       "latestInterimYTD": null,
       "evidence": {
@@ -1126,6 +1130,6 @@
     "blocked": 4,
     "researchOnly": 5,
     "approved": 0,
-    "warnings": 5
+    "warnings": 8
   }
 }
