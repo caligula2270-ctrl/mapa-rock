@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:08:29.119047+00:00",
+  "generatedAt": "2026-12-19T13:25:14.607881+00:00",
   "method": "Official SEC EDGAR 13F-HR XML. Raw line items are separate from aggregated SH/CUSIP change indicators. Amendments not merged, tickers/weights not inferred.",
   "filings": [
     {
