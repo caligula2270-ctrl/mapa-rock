@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "ticker": "ADBE",
-  "asOf": "2026-12-25",
-  "sourceRetrievedAt": "2026-12-25T17:16:13.120641+00:00",
+  "asOf": "2026-12-28",
+  "sourceRetrievedAt": "2026-12-28T20:55:06.207931+00:00",
   "financialPeriod": "2026-08-28",
   "status": "research_model_current",
   "blockingIssues": [],
