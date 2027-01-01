@@ -1,11 +1,13 @@
 {
   "schema": 1,
   "ticker": "ADBE",
-  "asOf": "2026-12-31",
-  "sourceRetrievedAt": "2026-12-31T17:57:44.821613+00:00",
+  "asOf": "2027-01-01",
+  "sourceRetrievedAt": "2027-01-01T18:19:45.059439+00:00",
   "financialPeriod": "2026-08-28",
-  "status": "research_model_current",
-  "blockingIssues": [],
+  "status": "review_required",
+  "blockingIssues": [
+    "DOCUMENTED_QUARTER_STALE"
+  ],
   "sources": {
     "annual": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
     "interim": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
@@ -553,7 +555,7 @@
       }
     ]
   },
-  "reviewThresholdUSD": 188.0,
+  "reviewThresholdUSD": null,
   "marginOfSafetyAssumption": 0.3,
   "decisionReady": false,
   "limitations": [
